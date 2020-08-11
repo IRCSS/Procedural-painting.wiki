@@ -7,7 +7,7 @@ I am using **Unity 2019.1.14f1** on Windows (**DirectX11**). I would recommend y
 #### Control Center
 After you download the the project, open the Main scene in Assets/Scenes. There is a *Manager* Gameobject, if you click on that, in your Inspector, you will see a *Evolution Manager* attached as a component to this Game Object. This component is the control center of the whole project. 
 
-[instert image]
+![screenshot](https://github.com/IRCSS/Procedural-painting/blob/master/documentation/ControlCenter.jpg)
 
 #### Importing your own Images
 You can drag and drop your image in the *Image to Reproduce* property. If it is black and white, check the black and white bool. 
