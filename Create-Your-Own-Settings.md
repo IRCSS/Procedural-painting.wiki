@@ -16,7 +16,7 @@ The setting defines how the algorithm should build its **Stages**. An stage is a
 The parameters of the Run Settings are well documented, if you hover your mouse over any of them, you will get a tool tip that explains its functionality. For example here is the Settings for the 20 minutes run. 
 [Insert Image]
 
-The first part of the settings, the **Global Settings** is applied to all stages created in the painting attempt. To get an explanation to what each setting does, just hover your mouse over it. For example if you would like to provide your own brushes, you can drag and drop the brush you have created in the Brush Texture section. For more information on how to create your own brushes, head over to Create Your Own Brush Page[Insert Link]. 
+The first part of the settings, the **Global Settings** is applied to all stages created in the painting attempt. To get an explanation to what each setting does, just hover your mouse over it. For example if you would like to provide your own brushes, you can drag and drop the brush you have created in the Brush Texture section. For more information on how to create your own brushes, head over to [Create Your Own Brush Page](https://github.com/IRCSS/Procedural-painting/wiki/Create-Your-Own-Brushes). 
 
 The second section is the **Stage Series**. A stage series is a collection of Stages that have the exact same settings. For more detailed paintings, you might wish to have 300 attempts at painting finer details, no way you want to create 300 Stages by hand. Hence I made this system where instead of directly defining a Stage, you define a Stage Series which is a prototype of Stage Settings and say how many of stages like this you want to have. Here again, each parameter is documented on the tool tip. 
 
