@@ -23,7 +23,7 @@ Once these steps are done, drag and drop your image in the *Image to Reproduce* 
 #### Chose a Run Setting
 The last property you need to be aware of is the *Run Setting*. This setting determines how long the painting will take and how detailed it will be. I have prepared 4 presets in the Assets/Settings folder which you can use. The settings are named after how long they take to finish the painting on my Nvidia 2070 graphic card. If you are experiencing performance issues, either reduce the image size, or head to the settings and reduce on each Stage Series the *Population Pool Number.*
 
-Here is a visual example of how an image looks on 15, 30 and 2 and half hour run with different settings. If you wish to create your own Settings, have a look at the Create Your Own Setting Page[Insert Link]. This will give you the ability to do things like Provide Your Own Brushes[Insert Link].  
+Here is a visual example of how an image looks on 15, 30 and 2 and half hour run with different settings. If you wish to create your own Settings, have a look at the [Create You Own Settings Page](https://github.com/IRCSS/Procedural-painting/wiki/Create-Your-Own-Settings). This will give you the ability to do things like [Create Your Own Brushes](https://github.com/IRCSS/Procedural-painting/wiki/Create-Your-Own-Brushes).  
       
 ![screenshot](https://github.com/IRCSS/Procedural-painting/blob/master/documentation/Settings.jpg)
 
