@@ -28,7 +28,7 @@ Here is a visual example of how an image looks on 15, 30 and 2 and half hour run
 ![screenshot](https://github.com/IRCSS/Procedural-painting/blob/master/documentation/Settings.jpg)
 
 ### Run the Painting
-To start the painting, once you have selected or your desired settings press Play in the editor. If all is set correctly, the painting will start and you can view the progress in the Game Window. 
+To start the painting, once you have selected your desired settings press Play in the editor. If all is set correctly, the painting will start and you can view the progress in the Game Window. 
 
 If you open your Console, you will see information being printed about the process in real time. The most relevant info there is the *Current Stage*.  Once this value hits 0, that means your painting is finished. 
 
